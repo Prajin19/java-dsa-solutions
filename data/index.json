@@ -2567,6 +2567,22 @@
     "timestamp": 1796014966
   },
   {
+    "id": "389",
+    "slug": "find-the-difference",
+    "title": "Find the Difference",
+    "difficulty": "Easy",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Bit Manipulation",
+      "Sorting"
+    ],
+    "lang": "java",
+    "runtime": "3 ms",
+    "memory": "42.8 MB",
+    "timestamp": 1796892642
+  },
+  {
     "id": "392",
     "slug": "is-subsequence",
     "title": "Is Subsequence",
