@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=308%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=309%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;308+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;309+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-308-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-309-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-120-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-159-ffc01e?style=for-the-badge" alt="Medium"/>
-<img src="https://img.shields.io/badge/Hard-29-ff375f?style=for-the-badge" alt="Hard"/>
+<img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
 <img src="https://img.shields.io/github/last-commit/Prajin19/java-dsa-solutions?style=flat-square&color=5382a1" alt="Last commit"/>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 120   | 39% |
-| 🟡 **Medium** | 159 | 52% |
-| 🔴 **Hard**   | 29   | 9% |
-| **Total**     | **308** | 100% |
+| 🟡 **Medium** | 159 | 51% |
+| 🔴 **Hard**   | 30   | 10% |
+| **Total**     | **309** | 100% |
 
 </div>
 
@@ -52,8 +52,8 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 |:------|:---------|:--------:|
 | Array | `████████████████████` | 165 |
 | Hash Table | `████████░░░░░░░░░░░░` | 62 |
-| String | `███████░░░░░░░░░░░░░` | 61 |
-| Dynamic Programming | `██████░░░░░░░░░░░░░░` | 52 |
+| String | `████████░░░░░░░░░░░░` | 62 |
+| Dynamic Programming | `██████░░░░░░░░░░░░░░` | 53 |
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 51 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 44 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 42 |
@@ -415,11 +415,12 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🔴 Hard (29)</b></summary>
+<summary><b>🔴 Hard (30)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
 | 4 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/) | `Array` `Binary Search` `Divide and Conquer` | 3 ms | [Java](Hard/0004-median-of-two-sorted-arrays/Solution.java) |
+| 10 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/) | `String` `Dynamic Programming` `Recursion` | 2 ms | [Java](Hard/0010-regular-expression-matching/Solution.java) |
 | 25 | [Reverse Nodes in k-Group](https://leetcode.com/problems/reverse-nodes-in-k-group/) | `Linked List` `Recursion` | 0 ms | [Java](Hard/0025-reverse-nodes-in-k-group/Solution.java) |
 | 41 | [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) | `Array` `Hash Table` | 19 ms | [Java](Hard/0041-first-missing-positive/Solution.java) |
 | 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | `Array` `Two Pointers` `Dynamic Programming` | 0 ms | [Java](Hard/0042-trapping-rain-water/Solution.java) |
