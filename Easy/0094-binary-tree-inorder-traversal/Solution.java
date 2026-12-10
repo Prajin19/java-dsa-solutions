@@ -1,0 +1,40 @@
+/*
+ * 94. Binary Tree Inorder Traversal
+ * Difficulty: Easy
+ * Topics: Stack, Tree, Depth-First Search, Binary Tree
+ * Problem: https://leetcode.com/problems/binary-tree-inorder-traversal/
+ * Accepted: 2026-10-30 | Runtime: 0 ms | Memory: 42.8 MB
+ */
+
+/**
+ * Definition for a binary tree node.
+ * public class TreeNode {
+ *     int val;
+ *     TreeNode left;
+ *     TreeNode right;
+ *     TreeNode() {}
+ *     TreeNode(int val) { this.val = val; }
+ *     TreeNode(int val, TreeNode left, TreeNode right) {
+ *         this.val = val;
+ *         this.left = left;
+ *         this.right = right;
+ *     }
+ * }
+ */
+class Solution {
+    public List<Integer> inorderTraversal(TreeNode root) {
+        List<Integer> res=new ArrayList<>();
+        Stack<TreeNode> st=new Stack<>();
+        TreeNode curr=root;
+        while(curr!=null||!st.isEmpty()){
+            while(curr!=null){
+                st.add(curr);
+                curr=curr.left;
+            }
+            curr=st.pop();
+            res.add(curr.val);
+            curr=curr.right;
+        }
+        return res;
+    }
+}
