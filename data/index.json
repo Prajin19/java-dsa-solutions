@@ -14,6 +14,21 @@
     "timestamp": 1782799249
   },
   {
+    "id": "2",
+    "slug": "add-two-numbers",
+    "title": "Add Two Numbers",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Math",
+      "Recursion"
+    ],
+    "lang": "java",
+    "runtime": "1 ms",
+    "memory": "45.1 MB",
+    "timestamp": 1796882767
+  },
+  {
     "id": "3",
     "slug": "longest-substring-without-repeating-characters",
     "title": "Longest Substring Without Repeating Characters",
