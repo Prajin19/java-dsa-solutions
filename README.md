@@ -57,9 +57,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 51 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 44 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 42 |
+| Binary Tree | `█████░░░░░░░░░░░░░░░` | 37 |
 | Math | `█████░░░░░░░░░░░░░░░` | 37 |
 | Tree | `█████░░░░░░░░░░░░░░░` | 37 |
-| Binary Tree | `█████░░░░░░░░░░░░░░░` | 37 |
 | Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 35 |
 | Binary Search | `████░░░░░░░░░░░░░░░░` | 32 |
 | Matrix | `███░░░░░░░░░░░░░░░░░` | 22 |
@@ -89,6 +89,8 @@ java-dsa-solutions/
 ├── Hard/
 │   └── 0004-median-of-two-sorted-arrays/
 │       └── Solution.java
+├── data/
+│   └── index.json        # metadata used to build this README
 └── README.md
 ```
 
@@ -103,6 +105,8 @@ Each `Solution.java` starts with a header like this:
  * Accepted: <date> | Runtime: <ms> | Memory: <MB>
  */
 ```
+
+New accepted solutions are committed here automatically as soon as they pass on LeetCode.
 
 ## 🚀 Usage
 
