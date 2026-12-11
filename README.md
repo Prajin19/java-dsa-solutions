@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=310%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=311%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;310+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;311+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-310-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-311-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-121-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-159-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-160-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 121   | 39% |
-| 🟡 **Medium** | 159 | 51% |
+| 🟡 **Medium** | 160 | 51% |
 | 🔴 **Hard**   | 30   | 10% |
-| **Total**     | **310** | 100% |
+| **Total**     | **311** | 100% |
 
 </div>
 
@@ -51,10 +51,10 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
 | Array | `████████████████████` | 165 |
+| String | `████████░░░░░░░░░░░░` | 64 |
 | Hash Table | `████████░░░░░░░░░░░░` | 63 |
-| String | `████████░░░░░░░░░░░░` | 63 |
 | Dynamic Programming | `██████░░░░░░░░░░░░░░` | 53 |
-| Two Pointers | `██████░░░░░░░░░░░░░░` | 51 |
+| Two Pointers | `██████░░░░░░░░░░░░░░` | 52 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 44 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 43 |
 | Math | `█████░░░░░░░░░░░░░░░` | 38 |
@@ -249,7 +249,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (159)</b></summary>
+<summary><b>🟡 Medium (160)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -412,6 +412,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 2498 | [Frog Jump II](https://leetcode.com/problems/frog-jump-ii/) | `Array` `Binary Search` `Greedy` | 3 ms | [Java](Medium/2498-frog-jump-ii/Solution.java) |
 | 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | `String` `Sorting` | 52 ms | [Java](Medium/2785-sort-vowels-in-a-string/Solution.java) |
 | 2896 | [Apply Operations to Make Two Strings Equal](https://leetcode.com/problems/apply-operations-to-make-two-strings-equal/) | `String` `Dynamic Programming` | 1 ms | [Java](Medium/2896-apply-operations-to-make-two-strings-equal/Solution.java) |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | `Two Pointers` `String` | 13 ms | [Java](Medium/3983-subsequence-after-one-replacement/Solution.java) |
 
 </details>
 

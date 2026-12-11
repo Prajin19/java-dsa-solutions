@@ -4728,5 +4728,19 @@
     "runtime": "1 ms",
     "memory": "43 MB",
     "timestamp": 1796358385
+  },
+  {
+    "id": "3983",
+    "slug": "subsequence-after-one-replacement",
+    "title": "Subsequence After One Replacement",
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String"
+    ],
+    "lang": "java",
+    "runtime": "13 ms",
+    "memory": "47.5 MB",
+    "timestamp": 1796966447
   }
 ]
