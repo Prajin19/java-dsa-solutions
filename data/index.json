@@ -4716,6 +4716,22 @@
     "timestamp": 1796185447
   },
   {
+    "id": "3732",
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Math",
+      "Greedy",
+      "Sorting"
+    ],
+    "lang": "java",
+    "runtime": "21 ms",
+    "memory": "95.5 MB",
+    "timestamp": 1797044944
+  },
+  {
     "id": "3884",
     "slug": "first-matching-character-from-both-ends",
     "title": "First Matching Character From Both Ends",
