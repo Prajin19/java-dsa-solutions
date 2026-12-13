@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=312%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=313%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;312+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;313+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-312-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-313-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-121-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-161-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-162-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 121   | 39% |
-| 🟡 **Medium** | 161 | 52% |
+| 🟡 **Medium** | 162 | 52% |
 | 🔴 **Hard**   | 30   | 10% |
-| **Total**     | **312** | 100% |
+| **Total**     | **313** | 100% |
 
 </div>
 
@@ -50,13 +50,13 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Array | `████████████████████` | 166 |
+| Array | `████████████████████` | 167 |
 | String | `████████░░░░░░░░░░░░` | 64 |
 | Hash Table | `████████░░░░░░░░░░░░` | 63 |
 | Dynamic Programming | `██████░░░░░░░░░░░░░░` | 53 |
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 52 |
+| Sorting | `█████░░░░░░░░░░░░░░░` | 45 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 44 |
-| Sorting | `█████░░░░░░░░░░░░░░░` | 44 |
 | Math | `█████░░░░░░░░░░░░░░░` | 39 |
 | Binary Tree | `████░░░░░░░░░░░░░░░░` | 37 |
 | Tree | `████░░░░░░░░░░░░░░░░` | 37 |
@@ -249,7 +249,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (161)</b></summary>
+<summary><b>🟡 Medium (162)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -410,6 +410,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 2385 | [Amount of Time for Binary Tree to Be Infected](https://leetcode.com/problems/amount-of-time-for-binary-tree-to-be-infected/) | `Hash Table` `Tree` `Depth-First Search` | 11 ms | [Java](Medium/2385-amount-of-time-for-binary-tree-to-be-infected/Solution.java) |
 | 2491 | [Divide Players Into Teams of Equal Skill](https://leetcode.com/problems/divide-players-into-teams-of-equal-skill/) | `Array` `Hash Table` `Two Pointers` | 20 ms | [Java](Medium/2491-divide-players-into-teams-of-equal-skill/Solution.java) |
 | 2498 | [Frog Jump II](https://leetcode.com/problems/frog-jump-ii/) | `Array` `Binary Search` `Greedy` | 3 ms | [Java](Medium/2498-frog-jump-ii/Solution.java) |
+| 2542 | [Maximum Subsequence Score](https://leetcode.com/problems/maximum-subsequence-score/) | `Array` `Greedy` `Sorting` | 77 ms | [Java](Medium/2542-maximum-subsequence-score/Solution.java) |
 | 2785 | [Sort Vowels in a String](https://leetcode.com/problems/sort-vowels-in-a-string/) | `String` `Sorting` | 52 ms | [Java](Medium/2785-sort-vowels-in-a-string/Solution.java) |
 | 2896 | [Apply Operations to Make Two Strings Equal](https://leetcode.com/problems/apply-operations-to-make-two-strings-equal/) | `String` `Dynamic Programming` | 1 ms | [Java](Medium/2896-apply-operations-to-make-two-strings-equal/Solution.java) |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | `Array` `Math` `Greedy` | 21 ms | [Java](Medium/3732-maximum-product-of-three-elements-after-one-replacement/Solution.java) |

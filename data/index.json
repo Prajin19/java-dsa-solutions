@@ -4643,6 +4643,22 @@
     "timestamp": 1793934825
   },
   {
+    "id": "2542",
+    "slug": "maximum-subsequence-score",
+    "title": "Maximum Subsequence Score",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Greedy",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ],
+    "lang": "java",
+    "runtime": "77 ms",
+    "memory": "112.4 MB",
+    "timestamp": 1797135260
+  },
+  {
     "id": "2748",
     "slug": "number-of-beautiful-pairs",
     "title": "Number of Beautiful Pairs",
