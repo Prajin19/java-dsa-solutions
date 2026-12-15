@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=317%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=318%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;317+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;318+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-317-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-318-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-122-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-165-ffc01e?style=for-the-badge" alt="Medium"/>
-<img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
+<img src="https://img.shields.io/badge/Hard-31-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
 <img src="https://img.shields.io/github/last-commit/Prajin19/java-dsa-solutions?style=flat-square&color=5382a1" alt="Last commit"/>
@@ -41,8 +41,8 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 122   | 38% |
 | 🟡 **Medium** | 165 | 52% |
-| 🔴 **Hard**   | 30   | 9% |
-| **Total**     | **317** | 100% |
+| 🔴 **Hard**   | 31   | 10% |
+| **Total**     | **318** | 100% |
 
 </div>
 
@@ -423,7 +423,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🔴 Hard (30)</b></summary>
+<summary><b>🔴 Hard (31)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -457,6 +457,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1203 | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | `Depth-First Search` `Breadth-First Search` `Graph Theory` | 21 ms | [Java](Hard/1203-sort-items-by-groups-respecting-dependencies/Solution.java) |
 | 1944 | [Number of Visible People in a Queue](https://leetcode.com/problems/number-of-visible-people-in-a-queue/) | `Array` `Stack` `Monotonic Stack` | 6 ms | [Java](Hard/1944-number-of-visible-people-in-a-queue/Solution.java) |
 | 2223 | [Sum of Scores of Built Strings](https://leetcode.com/problems/sum-of-scores-of-built-strings/) | `String` `Binary Search` `Rolling Hash` | 9 ms | [Java](Hard/2223-sum-of-scores-of-built-strings/Solution.java) |
+| 4142 | [Smallest Balanced Split Queries](https://leetcode.com/problems/smallest-balanced-split-queries/) |  | 60 ms | [Java](Hard/4142-smallest-balanced-split-queries/Solution.java) |
 
 </details>
 

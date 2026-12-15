@@ -4823,5 +4823,16 @@
     "runtime": "79 ms",
     "memory": "55.3 MB",
     "timestamp": 1797307406
+  },
+  {
+    "id": "4142",
+    "slug": "smallest-balanced-split-queries",
+    "title": "Smallest Balanced Split Queries",
+    "difficulty": "Hard",
+    "tags": [],
+    "lang": "java",
+    "runtime": "60 ms",
+    "memory": "128.2 MB",
+    "timestamp": 1797309912
   }
 ]
