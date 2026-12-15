@@ -4471,6 +4471,22 @@
     "timestamp": 1782836917
   },
   {
+    "id": "1992",
+    "slug": "find-all-groups-of-farmland",
+    "title": "Find All Groups of Farmland",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Depth-First Search",
+      "Breadth-First Search",
+      "Matrix"
+    ],
+    "lang": "java",
+    "runtime": "11 ms",
+    "memory": "98.2 MB",
+    "timestamp": 1797303982
+  },
+  {
     "id": "2043",
     "slug": "simple-bank-system",
     "title": "Simple Bank System",

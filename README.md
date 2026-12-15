@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=313%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=314%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;313+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;314+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-313-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-314-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-121-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-162-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-163-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 121   | 39% |
-| 🟡 **Medium** | 162 | 52% |
+| 🟡 **Medium** | 163 | 52% |
 | 🔴 **Hard**   | 30   | 10% |
-| **Total**     | **313** | 100% |
+| **Total**     | **314** | 100% |
 
 </div>
 
@@ -50,19 +50,19 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Array | `████████████████████` | 167 |
+| Array | `████████████████████` | 168 |
 | String | `████████░░░░░░░░░░░░` | 64 |
 | Hash Table | `████████░░░░░░░░░░░░` | 63 |
 | Dynamic Programming | `██████░░░░░░░░░░░░░░` | 53 |
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 52 |
+| Depth-First Search | `█████░░░░░░░░░░░░░░░` | 45 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 45 |
-| Depth-First Search | `█████░░░░░░░░░░░░░░░` | 44 |
 | Math | `█████░░░░░░░░░░░░░░░` | 39 |
 | Binary Tree | `████░░░░░░░░░░░░░░░░` | 37 |
 | Tree | `████░░░░░░░░░░░░░░░░` | 37 |
-| Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 35 |
+| Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 36 |
 | Binary Search | `████░░░░░░░░░░░░░░░░` | 32 |
-| Matrix | `███░░░░░░░░░░░░░░░░░` | 22 |
+| Matrix | `███░░░░░░░░░░░░░░░░░` | 23 |
 | Stack | `██░░░░░░░░░░░░░░░░░░` | 20 |
 | Linked List | `██░░░░░░░░░░░░░░░░░░` | 19 |
 
@@ -249,7 +249,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (162)</b></summary>
+<summary><b>🟡 Medium (163)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -404,6 +404,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1466 | [Reorder Routes to Make All Paths Lead to the City Zero](https://leetcode.com/problems/reorder-routes-to-make-all-paths-lead-to-the-city-zero/) | `Depth-First Search` `Breadth-First Search` `Graph Theory` | 36 ms | [Java](Medium/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero/Solution.java) |
 | 1497 | [Check If Array Pairs Are Divisible by k](https://leetcode.com/problems/check-if-array-pairs-are-divisible-by-k/) | `Array` `Hash Table` `Counting` | 4 ms | [Java](Medium/1497-check-if-array-pairs-are-divisible-by-k/Solution.java) |
 | 1679 | [Max Number of K-Sum Pairs](https://leetcode.com/problems/max-number-of-k-sum-pairs/) | `Array` `Hash Table` `Two Pointers` | 23 ms | [Java](Medium/1679-max-number-of-k-sum-pairs/Solution.java) |
+| 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | `Array` `Depth-First Search` `Breadth-First Search` | 11 ms | [Java](Medium/1992-find-all-groups-of-farmland/Solution.java) |
 | 2043 | [Simple Bank System](https://leetcode.com/problems/simple-bank-system/) | `Array` `Hash Table` `Design` | 95 ms | [Java](Medium/2043-simple-bank-system/Solution.java) |
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | `Array` `Prefix Sum` | 4 ms | [Java](Medium/2256-minimum-average-difference/Solution.java) |
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | `Array` `Hash Table` `Simulation` | 36 ms | [Java](Medium/2295-replace-elements-in-an-array/Solution.java) |
