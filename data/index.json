@@ -3226,6 +3226,21 @@
     "timestamp": 1774972857
   },
   {
+    "id": "647",
+    "slug": "palindromic-substrings",
+    "title": "Palindromic Substrings",
+    "difficulty": "Medium",
+    "tags": [
+      "Two Pointers",
+      "String",
+      "Dynamic Programming"
+    ],
+    "lang": "java",
+    "runtime": "5 ms",
+    "memory": "42.5 MB",
+    "timestamp": 1797324765
+  },
+  {
     "id": "653",
     "slug": "two-sum-iv-input-is-a-bst",
     "title": "Two Sum IV - Input is a BST",
