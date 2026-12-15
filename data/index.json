@@ -4801,5 +4801,16 @@
     "runtime": "1 ms",
     "memory": "46.1 MB",
     "timestamp": 1797305124
+  },
+  {
+    "id": "4140",
+    "slug": "count-pairs-with-equal-digit-sum-and-index-gap",
+    "title": "Count Pairs With Equal Digit Sum and Index Gap",
+    "difficulty": "Medium",
+    "tags": [],
+    "lang": "java",
+    "runtime": "302 ms",
+    "memory": "137 MB",
+    "timestamp": 1797305907
   }
 ]
