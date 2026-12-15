@@ -3367,6 +3367,20 @@
     "timestamp": 1796188595
   },
   {
+    "id": "707",
+    "slug": "design-linked-list",
+    "title": "Design Linked List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Design"
+    ],
+    "lang": "java",
+    "runtime": "7 ms",
+    "memory": "46.6 MB",
+    "timestamp": 1797338496
+  },
+  {
     "id": "724",
     "slug": "find-pivot-index",
     "title": "Find Pivot Index",

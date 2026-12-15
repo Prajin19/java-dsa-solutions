@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=320%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=321%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;320+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;321+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-320-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-321-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-123-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-166-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-167-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-31-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 123   | 38% |
-| 🟡 **Medium** | 166 | 52% |
+| 🟡 **Medium** | 167 | 52% |
 | 🔴 **Hard**   | 31   | 10% |
-| **Total**     | **320** | 100% |
+| **Total**     | **321** | 100% |
 
 </div>
 
@@ -63,7 +63,7 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 36 |
 | Binary Search | `████░░░░░░░░░░░░░░░░` | 32 |
 | Matrix | `███░░░░░░░░░░░░░░░░░` | 23 |
-| Linked List | `██░░░░░░░░░░░░░░░░░░` | 20 |
+| Linked List | `███░░░░░░░░░░░░░░░░░` | 21 |
 | Stack | `██░░░░░░░░░░░░░░░░░░` | 20 |
 
 ## 🛠️ Java Toolkit
@@ -251,7 +251,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (166)</b></summary>
+<summary><b>🟡 Medium (167)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -377,6 +377,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 658 | [Find K Closest Elements](https://leetcode.com/problems/find-k-closest-elements/) | `Array` `Two Pointers` `Binary Search` | 4 ms | [Java](Medium/0658-find-k-closest-elements/Solution.java) |
 | 695 | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/) | `Array` `Depth-First Search` `Breadth-First Search` | 2 ms | [Java](Medium/0695-max-area-of-island/Solution.java) |
 | 701 | [Insert into a Binary Search Tree](https://leetcode.com/problems/insert-into-a-binary-search-tree/) | `Tree` `Binary Search Tree` `Binary Tree` | 0 ms | [Java](Medium/0701-insert-into-a-binary-search-tree/Solution.java) |
+| 707 | [Design Linked List](https://leetcode.com/problems/design-linked-list/) | `Linked List` `Design` | 7 ms | [Java](Medium/0707-design-linked-list/Solution.java) |
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/) | `Array` `Stack` `Simulation` | 5 ms | [Java](Medium/0735-asteroid-collision/Solution.java) |
 | 739 | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | `Array` `Stack` `Monotonic Stack` | 24 ms | [Java](Medium/0739-daily-temperatures/Solution.java) |
 | 740 | [Delete and Earn](https://leetcode.com/problems/delete-and-earn/) | `Array` `Hash Table` `Dynamic Programming` | 2 ms | [Java](Medium/0740-delete-and-earn/Solution.java) |
