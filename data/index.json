@@ -4790,5 +4790,16 @@
     "runtime": "13 ms",
     "memory": "47.5 MB",
     "timestamp": 1796966447
+  },
+  {
+    "id": "4139",
+    "slug": "longest-subsequence-with-prime-differences-i",
+    "title": "Longest Subsequence With Prime Differences I",
+    "difficulty": "Easy",
+    "tags": [],
+    "lang": "java",
+    "runtime": "1 ms",
+    "memory": "46.1 MB",
+    "timestamp": 1797305124
   }
 ]

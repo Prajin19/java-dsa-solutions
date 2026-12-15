@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=314%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=315%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;314+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;315+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-314-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-121-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-315-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-122-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-163-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-30-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 121   | 39% |
+| 🟢 **Easy**   | 122   | 39% |
 | 🟡 **Medium** | 163 | 52% |
 | 🔴 **Hard**   | 30   | 10% |
-| **Total**     | **314** | 100% |
+| **Total**     | **315** | 100% |
 
 </div>
 
@@ -120,7 +120,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (121)</b></summary>
+<summary><b>🟢 Easy (122)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -245,6 +245,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 2810 | [Faulty Keyboard](https://leetcode.com/problems/faulty-keyboard/) | `String` `Simulation` | 5 ms | [Java](Easy/2810-faulty-keyboard/Solution.java) |
 | 3190 | [Find Minimum Operations to Make All Elements Divisible by Three](https://leetcode.com/problems/find-minimum-operations-to-make-all-elements-divisible-by-three/) | `Array` `Math` | 1 ms | [Java](Easy/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/Solution.java) |
 | 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | `Two Pointers` `String` | 1 ms | [Java](Easy/3884-first-matching-character-from-both-ends/Solution.java) |
+| 4139 | [Longest Subsequence With Prime Differences I](https://leetcode.com/problems/longest-subsequence-with-prime-differences-i/) |  | 1 ms | [Java](Easy/4139-longest-subsequence-with-prime-differences-i/Solution.java) |
 
 </details>
 
