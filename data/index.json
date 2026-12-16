@@ -4807,6 +4807,20 @@
     "timestamp": 1797044944
   },
   {
+    "id": "3738",
+    "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",
+    "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Dynamic Programming"
+    ],
+    "lang": "java",
+    "runtime": "25 ms",
+    "memory": "116.9 MB",
+    "timestamp": 1797399481
+  },
+  {
     "id": "3884",
     "slug": "first-matching-character-from-both-ends",
     "title": "First Matching Character From Both Ends",
