@@ -4821,6 +4821,20 @@
     "timestamp": 1797399481
   },
   {
+    "id": "3872",
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Enumeration"
+    ],
+    "lang": "java",
+    "runtime": "26 ms",
+    "memory": "165.9 MB",
+    "timestamp": 1797477749
+  },
+  {
     "id": "3884",
     "slug": "first-matching-character-from-both-ends",
     "title": "First Matching Character From Both Ends",
