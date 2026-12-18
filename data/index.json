@@ -4791,6 +4791,22 @@
     "timestamp": 1796185447
   },
   {
+    "id": "3500",
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "difficulty": "Hard",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix Sum",
+      "Li Chao Tree"
+    ],
+    "lang": "java",
+    "runtime": "34 ms",
+    "memory": "46.6 MB",
+    "timestamp": 1797563059
+  },
+  {
     "id": "3732",
     "slug": "maximum-product-of-three-elements-after-one-replacement",
     "title": "Maximum Product of Three Elements After One Replacement",
