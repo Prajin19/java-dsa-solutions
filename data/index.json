@@ -884,6 +884,20 @@
     "timestamp": 1796640192
   },
   {
+    "id": "86",
+    "slug": "partition-list",
+    "title": "Partition List",
+    "difficulty": "Medium",
+    "tags": [
+      "Linked List",
+      "Two Pointers"
+    ],
+    "lang": "java",
+    "runtime": "1 ms",
+    "memory": "43.4 MB",
+    "timestamp": 1797604323
+  },
+  {
     "id": "88",
     "slug": "merge-sorted-array",
     "title": "Merge Sorted Array",
