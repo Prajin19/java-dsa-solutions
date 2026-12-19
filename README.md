@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=326%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=327%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;326+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;327+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-326-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-124-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-327-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-125-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-170-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-32-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 124   | 38% |
+| 🟢 **Easy**   | 125   | 38% |
 | 🟡 **Medium** | 170 | 52% |
 | 🔴 **Hard**   | 32   | 10% |
-| **Total**     | **326** | 100% |
+| **Total**     | **327** | 100% |
 
 </div>
 
@@ -53,11 +53,11 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Array | `████████████████████` | 172 |
 | String | `████████░░░░░░░░░░░░` | 66 |
 | Hash Table | `███████░░░░░░░░░░░░░` | 63 |
-| Dynamic Programming | `███████░░░░░░░░░░░░░` | 56 |
+| Dynamic Programming | `███████░░░░░░░░░░░░░` | 57 |
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 55 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 45 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 45 |
-| Math | `█████░░░░░░░░░░░░░░░` | 40 |
+| Math | `█████░░░░░░░░░░░░░░░` | 41 |
 | Binary Tree | `████░░░░░░░░░░░░░░░░` | 37 |
 | Tree | `████░░░░░░░░░░░░░░░░` | 37 |
 | Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 36 |
@@ -120,7 +120,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (124)</b></summary>
+<summary><b>🟢 Easy (125)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -221,6 +221,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1046 | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/) | `Array` `Heap (Priority Queue)` | 1 ms | [Java](Easy/1046-last-stone-weight/Solution.java) |
 | 1051 | [Height Checker](https://leetcode.com/problems/height-checker/) | `Array` `Sorting` `Counting Sort` | 0 ms | [Java](Easy/1051-height-checker/Solution.java) |
 | 1071 | [Greatest Common Divisor of Strings](https://leetcode.com/problems/greatest-common-divisor-of-strings/) | `Math` `String` `Euclidean Algorithm` | 1 ms | [Java](Easy/1071-greatest-common-divisor-of-strings/Solution.java) |
+| 1137 | [N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/) | `Math` `Dynamic Programming` `Memoization` | 0 ms | [Java](Easy/1137-n-th-tribonacci-number/Solution.java) |
 | 1207 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | `Array` `Hash Table` | 2 ms | [Java](Easy/1207-unique-number-of-occurrences/Solution.java) |
 | 1290 | [Convert Binary Number in a Linked List to Integer](https://leetcode.com/problems/convert-binary-number-in-a-linked-list-to-integer/) | `Linked List` `Math` | 0 ms | [Java](Easy/1290-convert-binary-number-in-a-linked-list-to-integer/Solution.java) |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | `Array` `Math` | 1 ms | [Java](Easy/1295-find-numbers-with-even-number-of-digits/Solution.java) |

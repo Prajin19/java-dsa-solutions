@@ -4045,6 +4045,21 @@
     "timestamp": 1793783034
   },
   {
+    "id": "1137",
+    "slug": "n-th-tribonacci-number",
+    "title": "N-th Tribonacci Number",
+    "difficulty": "Easy",
+    "tags": [
+      "Math",
+      "Dynamic Programming",
+      "Memoization"
+    ],
+    "lang": "java",
+    "runtime": "0 ms",
+    "memory": "41.5 MB",
+    "timestamp": 1797659632
+  },
+  {
     "id": "1143",
     "slug": "longest-common-subsequence",
     "title": "Longest Common Subsequence",
