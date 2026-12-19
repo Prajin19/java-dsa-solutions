@@ -4483,6 +4483,21 @@
     "timestamp": 1772254927
   },
   {
+    "id": "1961",
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "title": "Check If String Is a Prefix of Array",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Two Pointers",
+      "String"
+    ],
+    "lang": "java",
+    "runtime": "1 ms",
+    "memory": "42.6 MB",
+    "timestamp": 1797659116
+  },
+  {
     "id": "1971",
     "slug": "find-if-path-exists-in-graph",
     "title": "Find if Path Exists in Graph",

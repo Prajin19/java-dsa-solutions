@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=325%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=326%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;325+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;326+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-325-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-123-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-326-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-124-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-170-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-32-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -39,10 +39,10 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
-| 🟢 **Easy**   | 123   | 38% |
+| 🟢 **Easy**   | 124   | 38% |
 | 🟡 **Medium** | 170 | 52% |
 | 🔴 **Hard**   | 32   | 10% |
-| **Total**     | **325** | 100% |
+| **Total**     | **326** | 100% |
 
 </div>
 
@@ -50,11 +50,11 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Array | `████████████████████` | 171 |
-| String | `████████░░░░░░░░░░░░` | 65 |
+| Array | `████████████████████` | 172 |
+| String | `████████░░░░░░░░░░░░` | 66 |
 | Hash Table | `███████░░░░░░░░░░░░░` | 63 |
 | Dynamic Programming | `███████░░░░░░░░░░░░░` | 56 |
-| Two Pointers | `██████░░░░░░░░░░░░░░` | 54 |
+| Two Pointers | `██████░░░░░░░░░░░░░░` | 55 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 45 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 45 |
 | Math | `█████░░░░░░░░░░░░░░░` | 40 |
@@ -120,7 +120,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 ## 📚 Problem Index
 
 <details>
-<summary><b>🟢 Easy (123)</b></summary>
+<summary><b>🟢 Easy (124)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -235,6 +235,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 1700 | [Number of Students Unable to Eat Lunch](https://leetcode.com/problems/number-of-students-unable-to-eat-lunch/) | `Array` `Stack` `Queue` | 0 ms | [Java](Easy/1700-number-of-students-unable-to-eat-lunch/Solution.java) |
 | 1732 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude/) | `Array` `Prefix Sum` | 0 ms | [Java](Easy/1732-find-the-highest-altitude/Solution.java) |
 | 1768 | [Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | `Two Pointers` `String` | 1 ms | [Java](Easy/1768-merge-strings-alternately/Solution.java) |
+| 1961 | [Check If String Is a Prefix of Array](https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/) | `Array` `Two Pointers` `String` | 1 ms | [Java](Easy/1961-check-if-string-is-a-prefix-of-array/Solution.java) |
 | 1971 | [Find if Path Exists in Graph](https://leetcode.com/problems/find-if-path-exists-in-graph/) | `Depth-First Search` `Breadth-First Search` `Union-Find` | 67 ms | [Java](Easy/1971-find-if-path-exists-in-graph/Solution.java) |
 | 1984 | [Minimum Difference Between Highest and Lowest of K Scores](https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores/) | `Array` `Sliding Window` `Sorting` | 8 ms | [Java](Easy/1984-minimum-difference-between-highest-and-lowest-of-k-scores/Solution.java) |
 | 1991 | [Find the Middle Index in Array](https://leetcode.com/problems/find-the-middle-index-in-array/) | `Array` `Prefix Sum` | 0 ms | [Java](Easy/1991-find-the-middle-index-in-array/Solution.java) |
