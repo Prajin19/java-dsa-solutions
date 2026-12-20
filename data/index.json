@@ -4590,6 +4590,21 @@
     "timestamp": 1770222206
   },
   {
+    "id": "2104",
+    "slug": "sum-of-subarray-ranges",
+    "title": "Sum of Subarray Ranges",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "lang": "java",
+    "runtime": "19 ms",
+    "memory": "46.4 MB",
+    "timestamp": 1797761031
+  },
+  {
     "id": "2215",
     "slug": "find-the-difference-of-two-arrays",
     "title": "Find the Difference of Two Arrays",
