@@ -1874,6 +1874,21 @@
     "timestamp": 1794626625
   },
   {
+    "id": "221",
+    "slug": "maximal-square",
+    "title": "Maximal Square",
+    "difficulty": "Medium",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "lang": "java",
+    "runtime": "9 ms",
+    "memory": "70.5 MB",
+    "timestamp": 1797761870
+  },
+  {
     "id": "225",
     "slug": "implement-stack-using-queues",
     "title": "Implement Stack using Queues",

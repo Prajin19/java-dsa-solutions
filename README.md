@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=328%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f89820,100:5382a1&height=200&section=header&text=Java%20DSA%20Solutions&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=329%20LeetCode%20problems%20solved%20in%20Java&descAlignY=58&descSize=18" width="100%" alt="Java DSA Solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;328+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=F89820&center=true&vCenter=true&width=640&lines=Data+Structures+%26+Algorithms+in+Java;329+Accepted+Solutions+%7C+Easy+%E2%80%A2+Medium+%E2%80%A2+Hard;Arrays+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Trees+%E2%80%A2+Binary+Search;Clean%2C+Optimised%2C+Interview-Ready+Code" alt="Typing SVG"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-328-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Solved-329-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
 <img src="https://img.shields.io/badge/Easy-125-00b8a3?style=for-the-badge" alt="Easy"/>
-<img src="https://img.shields.io/badge/Medium-171-ffc01e?style=for-the-badge" alt="Medium"/>
+<img src="https://img.shields.io/badge/Medium-172-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-32-ff375f?style=for-the-badge" alt="Hard"/>
 
 <a href="https://leetcode.com/u/Prajin19/"><img src="https://img.shields.io/badge/LeetCode-Prajin19-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode profile"/></a>
@@ -40,9 +40,9 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Difficulty | Solved | Share |
 |:----------:|:------:|:-----:|
 | 🟢 **Easy**   | 125   | 38% |
-| 🟡 **Medium** | 171 | 52% |
+| 🟡 **Medium** | 172 | 52% |
 | 🔴 **Hard**   | 32   | 10% |
-| **Total**     | **328** | 100% |
+| **Total**     | **329** | 100% |
 
 </div>
 
@@ -50,10 +50,10 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 
 | Topic | Coverage | Problems |
 |:------|:---------|:--------:|
-| Array | `████████████████████` | 173 |
+| Array | `████████████████████` | 174 |
 | String | `████████░░░░░░░░░░░░` | 66 |
 | Hash Table | `███████░░░░░░░░░░░░░` | 63 |
-| Dynamic Programming | `███████░░░░░░░░░░░░░` | 57 |
+| Dynamic Programming | `███████░░░░░░░░░░░░░` | 58 |
 | Two Pointers | `██████░░░░░░░░░░░░░░` | 55 |
 | Depth-First Search | `█████░░░░░░░░░░░░░░░` | 45 |
 | Sorting | `█████░░░░░░░░░░░░░░░` | 45 |
@@ -62,7 +62,7 @@ A curated collection of my **accepted Java solutions** to LeetCode problems, wri
 | Tree | `████░░░░░░░░░░░░░░░░` | 37 |
 | Breadth-First Search | `████░░░░░░░░░░░░░░░░` | 36 |
 | Binary Search | `████░░░░░░░░░░░░░░░░` | 32 |
-| Matrix | `███░░░░░░░░░░░░░░░░░` | 23 |
+| Matrix | `███░░░░░░░░░░░░░░░░░` | 24 |
 | Linked List | `███░░░░░░░░░░░░░░░░░` | 22 |
 | Stack | `██░░░░░░░░░░░░░░░░░░` | 21 |
 
@@ -253,7 +253,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 </details>
 
 <details>
-<summary><b>🟡 Medium (171)</b></summary>
+<summary><b>🟡 Medium (172)</b></summary>
 
 | # | Problem | Topics | Runtime | Solution |
 |:-:|:--------|:-------|:-------:|:--------:|
@@ -330,6 +330,7 @@ Browse by difficulty, or use the index below to jump straight to a problem. Each
 | 210 | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/) | `Depth-First Search` `Breadth-First Search` `Graph Theory` | 5 ms | [Java](Medium/0210-course-schedule-ii/Solution.java) |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/) | `Array` `Dynamic Programming` | 0 ms | [Java](Medium/0213-house-robber-ii/Solution.java) |
 | 215 | [Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) | `Array` `Divide and Conquer` `Sorting` | 80 ms | [Java](Medium/0215-kth-largest-element-in-an-array/Solution.java) |
+| 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/) | `Array` `Dynamic Programming` `Matrix` | 9 ms | [Java](Medium/0221-maximal-square/Solution.java) |
 | 229 | [Majority Element II](https://leetcode.com/problems/majority-element-ii/) | `Array` `Hash Table` `Sorting` | 2 ms | [Java](Medium/0229-majority-element-ii/Solution.java) |
 | 230 | [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/) | `Tree` `Depth-First Search` `Binary Search Tree` | 0 ms | [Java](Medium/0230-kth-smallest-element-in-a-bst/Solution.java) |
 | 235 | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | `Tree` `Depth-First Search` `Binary Search Tree` | 6 ms | [Java](Medium/0235-lowest-common-ancestor-of-a-binary-search-tree/Solution.java) |
