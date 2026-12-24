@@ -1,7 +1,7 @@
 <!-- lgs-readme:1 -->
 <div align="center">
 
-<img src="assets/java-header.svg" width="100%" alt="Java DSA Solutions: 330 accepted LeetCode solutions"/>
+<img src="assets/java-header-330.svg" width="100%" alt="Java DSA Solutions: 330 accepted LeetCode solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F89820&center=true&vCenter=true&width=720&lines=List%3CSolution%3E+solved+%3D+leetcode.accepted()%3B;solved.size()+%3D%3D+330+%2F%2F+Easy%2C+Medium+and+Hard;Arrays%2C+DP%2C+Graphs%2C+Trees%2C+Binary+Search;return+clean+%26%26+optimised+%26%26+interviewReady%3B" alt="Java typing line"/>
@@ -517,6 +517,6 @@ Open any `Solution.java` and paste it straight into the LeetCode editor to run i
 
 `if (helpful) repo.star();` ⭐
 
-<img src="assets/java-footer.svg" width="100%" alt="End of Solutions.java: 330 accepted"/>
+<img src="assets/java-footer-330.svg" width="100%" alt="End of Solutions.java: 330 accepted"/>
 
 </div>
