@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="352" viewBox="0 0 900 352" role="img" aria-label="Java DSA Solutions: 329 accepted solutions">
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 13.5px; fill: #BCBEC4; white-space: pre; }
+    .ln { opacity: 0; animation: in .35s ease-out forwards; }
+    .k { fill: #F89820; font-weight: 700; } .t { fill: #7FB4D6; } .n { fill: #2AACB8; } .s { fill: #6AAB73; }
+    .f { fill: #C77DBB; } .m { fill: #56A8F5; } .g { fill: #5A5D63; } .d { fill: #8C9096; } .w { fill: #FFFFFF; font-weight: 700; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    .cur { fill: #F89820; animation: blink 1s steps(1) infinite; }
+    .title { font-size: 38px; font-weight: 800; fill: #FFFFFF; }
+    .big { font-size: 64px; font-weight: 800; fill: #F89820; } .sub { font-size: 15px; fill: #9DB8C9; }
+    @media (prefers-reduced-motion: reduce) { .ln, .cur { animation: none; opacity: 1; } }
+  </style>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1B2A36"/><stop offset="1" stop-color="#2F5570"/></linearGradient></defs>
+  <rect width="900" height="352" rx="14" fill="url(#g)"/>
+  <!-- IDE window -->
+  <rect x="18" y="18" width="540" height="316" rx="10" fill="#1E1F22" stroke="#43454A"/>
+  <path d="M18 28a10 10 0 0 1 10-10h520a10 10 0 0 1 10 10v20H18z" fill="#2B2D30"/>
+  <circle cx="38" cy="33" r="5.5" fill="#FF5F57"/><circle cx="56" cy="33" r="5.5" fill="#FEBC2E"/><circle cx="74" cy="33" r="5.5" fill="#28C840"/>
+  <rect x="98" y="18" width="142" height="30" fill="#1E1F22"/><rect x="98" y="46" width="142" height="2" fill="#F89820"/>
+  <text x="169" y="37" text-anchor="middle" style="font-size:12.5px">Solutions.java</text>
+  <text x="50" y="76" class="g" text-anchor="end">1</text><text x="66" y="76" class="ln" style="animation-delay:0.00s" xml:space="preserve"><tspan class="k">package</tspan><tspan class=""> leetcode;</tspan></text>
+  <text x="50" y="94" class="g" text-anchor="end">2</text>
+  <text x="50" y="112" class="g" text-anchor="end">3</text><text x="66" y="112" class="ln" style="animation-delay:0.50s" xml:space="preserve"><tspan class="k">public class</tspan><tspan class="t"> Solutions</tspan><tspan class=""> {</tspan></text>
+  <text x="50" y="130" class="g" text-anchor="end">4</text><text x="66" y="130" class="ln" style="animation-delay:0.75s" xml:space="preserve"><tspan class="k">    static final int</tspan><tspan class="f"> EASY</tspan><tspan class=""> = </tspan><tspan class="n">125</tspan><tspan class="f">, MEDIUM</tspan><tspan class=""> = </tspan><tspan class="n">172</tspan><tspan class="f">, HARD</tspan><tspan class=""> = </tspan><tspan class="n">32</tspan><tspan class="">;</tspan></text>
+  <text x="50" y="148" class="g" text-anchor="end">5</text>
+  <text x="50" y="166" class="g" text-anchor="end">6</text><text x="66" y="166" class="ln" style="animation-delay:1.25s" xml:space="preserve"><tspan class="k">    public static void</tspan><tspan class="m"> main</tspan><tspan class="">(</tspan><tspan class="t">String</tspan><tspan class="">[] args) {</tspan></text>
+  <text x="50" y="184" class="g" text-anchor="end">7</text><text x="66" y="184" class="ln" style="animation-delay:1.50s" xml:space="preserve"><tspan class="t">        System</tspan><tspan class="">.</tspan><tspan class="f">out</tspan><tspan class="">.println(</tspan><tspan class="s">&quot;Accepted: &quot;</tspan></text>
+  <text x="50" y="202" class="g" text-anchor="end">8</text><text x="66" y="202" class="ln" style="animation-delay:1.75s" xml:space="preserve"><tspan class="">            + (</tspan><tspan class="f">EASY</tspan><tspan class=""> + </tspan><tspan class="f">MEDIUM</tspan><tspan class=""> + </tspan><tspan class="f">HARD</tspan><tspan class="">));</tspan></text>
+  <text x="50" y="220" class="g" text-anchor="end">9</text><text x="66" y="220" class="ln" style="animation-delay:2.00s" xml:space="preserve"><tspan class="">    }</tspan></text>
+  <text x="50" y="238" class="g" text-anchor="end">10</text><text x="66" y="238" class="ln" style="animation-delay:2.25s" xml:space="preserve"><tspan class="">}</tspan></text>
+  <!-- Run panel -->
+  <path d="M18 256h540" stroke="#43454A"/>
+  <text x="34" y="280" class="ln" style="animation-delay:2.75s" xml:space="preserve"><tspan class="k">$</tspan><tspan class="w"> java Solutions.java</tspan></text>
+  <text x="34" y="298" class="ln" style="animation-delay:3.00s" xml:space="preserve"><tspan class="s">Accepted: 329</tspan></text>
+  <text x="34" y="316" class="ln" style="animation-delay:3.25s" xml:space="preserve"><tspan class="d">Process finished with exit code 0</tspan></text>
+  <rect class="cur" x="306" y="304" width="8" height="15"/>
+  <!-- title -->
+  <text x="729" y="118" text-anchor="middle" class="title">Java DSA</text>
+  <text x="729" y="162" text-anchor="middle" class="title">Solutions</text>
+  <text x="729" y="234" text-anchor="middle" class="big">329</text>
+  <text x="729" y="262" text-anchor="middle" class="sub">accepted on LeetCode</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="70" viewBox="0 0 900 70" role="img" aria-label="End of Solutions.java, 329 solutions">
+  <style>
+    text { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 13.5px; fill: #BCBEC4; white-space: pre; }
+    .ln { opacity: 0; animation: in .35s ease-out forwards; }
+    .k { fill: #F89820; font-weight: 700; } .t { fill: #7FB4D6; } .n { fill: #2AACB8; } .s { fill: #6AAB73; }
+    .f { fill: #C77DBB; } .m { fill: #56A8F5; } .g { fill: #5A5D63; } .d { fill: #8C9096; } .w { fill: #FFFFFF; font-weight: 700; }
+    @keyframes in { to { opacity: 1; } }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .ln, .cur { animation: none; opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="899" height="69" rx="12" fill="#1E1F22" stroke="#43454A"/>
+  <text x="24" y="30" class="ln" xml:space="preserve">}<tspan class="d"> // end of Solutions.java: 329 accepted</tspan></text>
+  <text x="24" y="52" class="ln d" style="animation-delay:.6s">Process finished with exit code 0</text>
+</svg>
