@@ -2978,6 +2978,21 @@
     "timestamp": 1793725664
   },
   {
+    "id": "506",
+    "slug": "relative-ranks",
+    "title": "Relative Ranks",
+    "difficulty": "Easy",
+    "tags": [
+      "Array",
+      "Sorting",
+      "Heap (Priority Queue)"
+    ],
+    "lang": "java",
+    "runtime": "11 ms",
+    "memory": "47.1 MB",
+    "timestamp": 1798108116
+  },
+  {
     "id": "509",
     "slug": "fibonacci-number",
     "title": "Fibonacci Number",

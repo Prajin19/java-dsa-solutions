@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="352" viewBox="0 0 900 352" role="img" aria-label="Java DSA Solutions: 329 accepted solutions">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="352" viewBox="0 0 900 352" role="img" aria-label="Java DSA Solutions: 330 accepted solutions">
   <style>
     text { font-family: 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace; font-size: 13.5px; fill: #BCBEC4; white-space: pre; }
     .ln { opacity: 0; animation: in .35s ease-out forwards; }
@@ -22,7 +22,7 @@
   <text x="50" y="76" class="g" text-anchor="end">1</text><text x="66" y="76" class="ln" style="animation-delay:0.00s" xml:space="preserve"><tspan class="k">package</tspan><tspan class=""> leetcode;</tspan></text>
   <text x="50" y="94" class="g" text-anchor="end">2</text>
   <text x="50" y="112" class="g" text-anchor="end">3</text><text x="66" y="112" class="ln" style="animation-delay:0.50s" xml:space="preserve"><tspan class="k">public class</tspan><tspan class="t"> Solutions</tspan><tspan class=""> {</tspan></text>
-  <text x="50" y="130" class="g" text-anchor="end">4</text><text x="66" y="130" class="ln" style="animation-delay:0.75s" xml:space="preserve"><tspan class="k">    static final int</tspan><tspan class="f"> EASY</tspan><tspan class=""> = </tspan><tspan class="n">125</tspan><tspan class="f">, MEDIUM</tspan><tspan class=""> = </tspan><tspan class="n">172</tspan><tspan class="f">, HARD</tspan><tspan class=""> = </tspan><tspan class="n">32</tspan><tspan class="">;</tspan></text>
+  <text x="50" y="130" class="g" text-anchor="end">4</text><text x="66" y="130" class="ln" style="animation-delay:0.75s" xml:space="preserve"><tspan class="k">    static final int</tspan><tspan class="f"> EASY</tspan><tspan class=""> = </tspan><tspan class="n">126</tspan><tspan class="f">, MEDIUM</tspan><tspan class=""> = </tspan><tspan class="n">172</tspan><tspan class="f">, HARD</tspan><tspan class=""> = </tspan><tspan class="n">32</tspan><tspan class="">;</tspan></text>
   <text x="50" y="148" class="g" text-anchor="end">5</text>
   <text x="50" y="166" class="g" text-anchor="end">6</text><text x="66" y="166" class="ln" style="animation-delay:1.25s" xml:space="preserve"><tspan class="k">    public static void</tspan><tspan class="m"> main</tspan><tspan class="">(</tspan><tspan class="t">String</tspan><tspan class="">[] args) {</tspan></text>
   <text x="50" y="184" class="g" text-anchor="end">7</text><text x="66" y="184" class="ln" style="animation-delay:1.50s" xml:space="preserve"><tspan class="t">        System</tspan><tspan class="">.</tspan><tspan class="f">out</tspan><tspan class="">.println(</tspan><tspan class="s">&quot;Accepted: &quot;</tspan></text>
@@ -32,12 +32,12 @@
   <!-- Run panel -->
   <path d="M18 256h540" stroke="#43454A"/>
   <text x="34" y="280" class="ln" style="animation-delay:2.75s" xml:space="preserve"><tspan class="k">$</tspan><tspan class="w"> java Solutions.java</tspan></text>
-  <text x="34" y="298" class="ln" style="animation-delay:3.00s" xml:space="preserve"><tspan class="s">Accepted: 329</tspan></text>
+  <text x="34" y="298" class="ln" style="animation-delay:3.00s" xml:space="preserve"><tspan class="s">Accepted: 330</tspan></text>
   <text x="34" y="316" class="ln" style="animation-delay:3.25s" xml:space="preserve"><tspan class="d">Process finished with exit code 0</tspan></text>
   <rect class="cur" x="306" y="304" width="8" height="15"/>
   <!-- title -->
   <text x="729" y="118" text-anchor="middle" class="title">Java DSA</text>
   <text x="729" y="162" text-anchor="middle" class="title">Solutions</text>
-  <text x="729" y="234" text-anchor="middle" class="big">329</text>
+  <text x="729" y="234" text-anchor="middle" class="big">330</text>
   <text x="729" y="262" text-anchor="middle" class="sub">accepted on LeetCode</text>
 </svg>

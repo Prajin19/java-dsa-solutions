@@ -1,17 +1,17 @@
 <!-- lgs-readme:1 -->
 <div align="center">
 
-<img src="assets/java-header.svg" width="100%" alt="Java DSA Solutions: 329 accepted LeetCode solutions"/>
+<img src="assets/java-header.svg" width="100%" alt="Java DSA Solutions: 330 accepted LeetCode solutions"/>
 
 <a href="https://github.com/Prajin19/java-dsa-solutions">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F89820&center=true&vCenter=true&width=720&lines=List%3CSolution%3E+solved+%3D+leetcode.accepted()%3B;solved.size()+%3D%3D+329+%2F%2F+Easy%2C+Medium+and+Hard;Arrays%2C+DP%2C+Graphs%2C+Trees%2C+Binary+Search;return+clean+%26%26+optimised+%26%26+interviewReady%3B" alt="Java typing line"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F89820&center=true&vCenter=true&width=720&lines=List%3CSolution%3E+solved+%3D+leetcode.accepted()%3B;solved.size()+%3D%3D+330+%2F%2F+Easy%2C+Medium+and+Hard;Arrays%2C+DP%2C+Graphs%2C+Trees%2C+Binary+Search;return+clean+%26%26+optimised+%26%26+interviewReady%3B" alt="Java typing line"/>
 </a>
 
 <br/>
 
 <img src="https://img.shields.io/badge/Language-Java-f89820?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-<img src="https://img.shields.io/badge/Solved-329-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
-<img src="https://img.shields.io/badge/Easy-125-00b8a3?style=for-the-badge" alt="Easy"/>
+<img src="https://img.shields.io/badge/Solved-330-2ea44f?style=for-the-badge&logo=leetcode&logoColor=white" alt="Solved"/>
+<img src="https://img.shields.io/badge/Easy-126-00b8a3?style=for-the-badge" alt="Easy"/>
 <img src="https://img.shields.io/badge/Medium-172-ffc01e?style=for-the-badge" alt="Medium"/>
 <img src="https://img.shields.io/badge/Hard-32-ff375f?style=for-the-badge" alt="Hard"/>
 
@@ -26,7 +26,7 @@
 package leetcode;
 
 /**
- * 329 accepted LeetCode solutions in Java.
+ * 330 accepted LeetCode solutions in Java.
  *
  * @author  Prajin19
  * @version December 2026
@@ -45,7 +45,7 @@ My **accepted Java solutions** to LeetCode problems, written while preparing for
 
 ```java
 enum Difficulty {
-    EASY(125),     // 38%
+    EASY(126),     // 38%
     MEDIUM(172),   // 52%
     HARD(32);      // 10%
 
@@ -57,7 +57,7 @@ enum Difficulty {
 
 ```text
 jshell> Arrays.stream(Difficulty.values()).mapToInt(d -> d.solved).sum()
-$1 ==> 329
+$1 ==> 330
 ```
 
 <div align="center">
@@ -76,13 +76,13 @@ jshell> solutions.stream()
    ...>     .sorted(comparingByValue(reverseOrder())).limit(15)
    ...>     .forEach(Printer::bar)
 
-Array                 ████████████████████████  174
+Array                 ████████████████████████  175
 String                █████████░░░░░░░░░░░░░░░   66
 Hash Table            █████████░░░░░░░░░░░░░░░   63
 Dynamic Programming   ████████░░░░░░░░░░░░░░░░   58
 Two Pointers          ████████░░░░░░░░░░░░░░░░   55
+Sorting               ██████░░░░░░░░░░░░░░░░░░   46
 Depth-First Search    ██████░░░░░░░░░░░░░░░░░░   45
-Sorting               ██████░░░░░░░░░░░░░░░░░░   45
 Math                  ██████░░░░░░░░░░░░░░░░░░   41
 Binary Tree           █████░░░░░░░░░░░░░░░░░░░   37
 Tree                  █████░░░░░░░░░░░░░░░░░░░   37
@@ -146,7 +146,7 @@ Those fields are the header of every file:
 ## 📚 `switch (difficulty)`
 
 <details>
-<summary><b>🟢 <code>case EASY -></code></b> 125 solutions</summary>
+<summary><b>🟢 <code>case EASY -></code></b> 126 solutions</summary>
 
 | id | Problem | Topics | Runtime | Solution |
 |---:|:--------|:-------|:-------:|:--------:|
@@ -217,6 +217,7 @@ Those fields are the header of every file:
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | `Array` `Two Pointers` `Greedy` | 16 ms | [`.java`](Easy/0455-assign-cookies/Solution.java) |
 | 463 | [Island Perimeter](https://leetcode.com/problems/island-perimeter/) | `Array` `Depth-First Search` `Breadth-First Search` | 4 ms | [`.java`](Easy/0463-island-perimeter/Solution.java) |
 | 496 | [Next Greater Element I](https://leetcode.com/problems/next-greater-element-i/) | `Array` `Hash Table` `Stack` | 4 ms | [`.java`](Easy/0496-next-greater-element-i/Solution.java) |
+| 506 | [Relative Ranks](https://leetcode.com/problems/relative-ranks/) | `Array` `Sorting` `Heap (Priority Queue)` | 11 ms | [`.java`](Easy/0506-relative-ranks/Solution.java) |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | `Math` `Dynamic Programming` `Recursion` | 0 ms | [`.java`](Easy/0509-fibonacci-number/Solution.java) |
 | 541 | [Reverse String II](https://leetcode.com/problems/reverse-string-ii/) | `Two Pointers` `String` | 1 ms | [`.java`](Easy/0541-reverse-string-ii/Solution.java) |
 | 543 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | `Tree` `Depth-First Search` `Binary Tree` | 1 ms | [`.java`](Easy/0543-diameter-of-binary-tree/Solution.java) |
@@ -516,6 +517,6 @@ Open any `Solution.java` and paste it straight into the LeetCode editor to run i
 
 `if (helpful) repo.star();` ⭐
 
-<img src="assets/java-footer.svg" width="100%" alt="End of Solutions.java: 329 accepted"/>
+<img src="assets/java-footer.svg" width="100%" alt="End of Solutions.java: 330 accepted"/>
 
 </div>
