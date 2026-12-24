@@ -30,7 +30,7 @@ package leetcode;
  *
  * @author  Prajin19
  * @version December 2026
- * @see     <a href="https://leetcode.com/u/Prajin19/">LeetCode profile</a>
+ * @see     https://leetcode.com/u/Prajin19/
  */
 public final class Solutions {
 ```
@@ -96,15 +96,19 @@ Stack                 ███░░░░░░░░░░░░░░░░�
 ## 🛠️ `import java.util.*;`
 
 ```java
-import java.util.*;            // HashMap, HashSet, ArrayList, LinkedList, PriorityQueue, ArrayDeque, Stack, Comparator
+import java.util.*;            // HashMap, HashSet, ArrayList, LinkedList,
+                               // PriorityQueue, ArrayDeque, Stack
 import java.util.function.*;   // lambdas
 
-interface Toolkit {
-    String[] TECHNIQUES = { "two pointers", "sliding window", "prefix sums", "binary search on answer",
-                            "monotonic stack", "backtracking" };
-    String[] GRAPHS     = { "DFS", "BFS", "topological sort", "Tarjan's bridges", "tree serialisation" };
-    String[] DP         = { "memoisation", "bottom-up tabulation", "space-optimised 1D/2D", "interval", "knapsack" };
-    String[] LANGUAGE   = { "StringBuilder", "long for overflow safety", "custom classes for design problems" };
+enum Technique {
+    TWO_POINTERS, SLIDING_WINDOW, PREFIX_SUMS, MONOTONIC_STACK,
+    BINARY_SEARCH_ON_ANSWER, BACKTRACKING,
+
+    // graphs and trees
+    DFS, BFS, TOPOLOGICAL_SORT, TARJANS_BRIDGES, TREE_SERIALISATION,
+
+    // dynamic programming
+    MEMOISATION, TABULATION, SPACE_OPTIMISED_DP, INTERVAL_DP, KNAPSACK
 }
 ```
 
@@ -115,15 +119,16 @@ Each difficulty is a package and each problem is one `Solution.java`.
 ```text
 java-dsa-solutions
 ├── Easy/      0001-two-sum/Solution.java
-├── Medium/    0003-longest-substring-without-repeating-characters/Solution.java
+├── Medium/    0002-add-two-numbers/Solution.java
 ├── Hard/      0004-median-of-two-sorted-arrays/Solution.java
 ├── assets/    README banners
 └── data/      index.json, the metadata behind this README
 ```
 
 ```java
-record Solution(int id, String title, Difficulty difficulty, List<String> topics,
-                String runtime, String memory, LocalDate accepted) { }
+record Solution(int id, String title, Difficulty difficulty,
+                List<String> topics, LocalDate accepted,
+                String runtime, String memory) { }
 ```
 
 Those fields are the header of every file:
